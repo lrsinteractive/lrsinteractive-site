@@ -3,15 +3,62 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>LRS Interactive LLC</title>
-  <meta name="description" content="LRS Interactive LLC is an independent software studio developing mobile apps, games, and digital tools.">
+  <title>LRS Interactive LLC | Agent APIs &amp; Mobile Apps</title>
+  <meta name="description" content="Pay-per-request APIs for web research, PDF extraction, company intelligence and Base blockchain data. LRS Interactive LLC also develops Replay for iOS.">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Homepage only. Shared Replay styles remain unchanged. */
+    .home-intro { padding: 66px 0 36px; }
+    .home-intro h1 { max-width: 850px; }
+    .home-intro .lead { max-width: 760px; }
+    .api-hero { background: #142c3c; color: #fff; border-radius: 24px; padding: clamp(26px, 5vw, 52px); margin: 0 0 36px; }
+    .api-hero .eyebrow { color: #a9dce0; }
+    .api-hero h2 { font-size: clamp(1.9rem, 4vw, 3.2rem); line-height: 1.12; letter-spacing: -.035em; margin: 0 0 16px; max-width: 720px; }
+    .api-hero p { color: #d9e6ec; max-width: 720px; }
+    .api-facts { display: flex; flex-wrap: wrap; gap: 8px 18px; padding: 0; list-style: none; font-size: .92rem; font-weight: 650; color: #d9e6ec; margin: 22px 0; }
+    .api-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .api-actions .button { margin-top: 0; }
+    .api-hero .button { background: #e0f2ee; color: #142c3c; }
+    .api-hero .button:hover { background: #fff; }
+    .api-hero .button-secondary { background: transparent; color: white; border: 1px solid #8ca8b6; }
+    .api-hero .button-secondary:hover { background: #27495c; }
+    .home-section { padding: 18px 0 42px; scroll-margin-top: 24px; }
+    .home-section h2 { font-size: clamp(1.6rem, 3vw, 2.25rem); line-height: 1.2; margin: 0 0 10px; letter-spacing: -.025em; }
+    .section-lead { color: var(--muted); margin: 0 0 24px; max-width: 800px; }
+    .api-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .api-card { background: white; border: 1px solid var(--border); border-radius: 18px; padding: 24px; min-width: 0; }
+    .api-card h3 { margin: 0 0 8px; font-size: 1.2rem; }
+    .api-card p { color: var(--muted); margin: 0 0 18px; }
+    .api-routes { list-style: none; margin: 0; padding: 0; }
+    .api-routes li { padding: 8px 0; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 14px; font-size: .9rem; }
+    .api-routes code { font-size: .79rem; color: #35596d; overflow-wrap: anywhere; }
+    .api-install { background: white; border: 1px solid var(--border); border-radius: 18px; padding: clamp(20px, 4vw, 32px); }
+    .api-install h3 { margin: 0 0 8px; }
+    .api-install p { color: var(--muted); }
+    .api-install pre { margin: 12px 0; padding: 16px; background: #142c3c; color: #e0f2ee; border-radius: 10px; overflow-x: auto; font-size: .88rem; line-height: 1.65; }
+    .api-install details { margin: 12px 0; }
+    .api-install summary { cursor: pointer; color: var(--accent-dark); font-weight: 600; }
+    .api-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 18px; }
+    .api-links a { font-weight: 600; }
+    .api-note { font-size: .9rem; color: var(--muted); margin-top: 16px; }
+    .home-apps .card-grid { padding: 14px 0 0; }
+    .home-contact { padding-bottom: 54px; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid #1f5f8b; outline-offset: 4px; }
+    .api-hero a:focus-visible { outline-color: #a9dce0; }
+    @media (max-width: 740px) {
+      .home-intro { padding-top: 42px; }
+      .api-grid { grid-template-columns: 1fr; }
+      .api-card { padding: 20px; }
+      .api-hero { border-radius: 18px; }
+    }
+  </style>
 </head>
 <body>
   <header class="site-header">
     <div class="container nav">
       <a class="logo" href="/">LRS Interactive</a>
-      <nav>
+      <nav aria-label="Main navigation">
+        <a href="#apis">Agent APIs</a>
         <a href="/replay/">Replay</a>
         <a href="/replay/support/">Support</a>
         <a href="/replay/privacy/">Privacy</a>
@@ -20,15 +67,138 @@
   </header>
 
   <main>
-    <section class="hero container">
+    <section class="hero container home-intro">
       <p class="eyebrow">Independent software studio</p>
-      <h1>Apps, games, and digital tools built with care.</h1>
-      <p class="lead">
-        LRS Interactive LLC develops mobile applications and games for iOS, including Replay: Save & Watch Later.
-      </p>
+      <h1>Useful software for people and AI agents.</h1>
+      <p class="lead">LRS Interactive LLC builds research and data tools for autonomous agents and developers, alongside consumer apps and games.</p>
     </section>
 
-    <section class="container card-grid">
+    <div class="container" id="apis">
+      <section class="api-hero" aria-labelledby="api-heading">
+        <p class="eyebrow">LRS Interactive APIs</p>
+        <h2 id="api-heading">Research-ready data. Pay only for the requests you authorize.</h2>
+        <p>Extract financial tables from public PDFs, research company websites, verify citations and analyze Base blockchain data with 23 pay-per-request APIs.</p>
+        <ul class="api-facts">
+          <li>23 API tools</li>
+          <li>USDC on Base</li>
+          <li>x402 v2 payments</li>
+          <li>MCP integration</li>
+        </ul>
+        <div class="api-actions">
+          <a class="button" href="https://api.lrsinteractive.co/docs">Explore API documentation</a>
+          <a class="button button-secondary" href="#install">Install agent tools</a>
+        </div>
+      </section>
+
+      <section class="home-section" aria-labelledby="catalog-heading">
+        <h2 id="catalog-heading">API catalog</h2>
+        <p class="section-lead">All routes accept POST requests. Discover tools and request an unsigned quote without payment. The live HTTP 402 challenge provides the authoritative price in USDC before you authorize a purchase.</p>
+        <div class="api-grid">
+        <article class="api-card">
+          <h3>Web research</h3>
+          <p>Check citations, extract public web content and turn static webpages into structured data.</p>
+          <ul class="api-routes">
+            <li><span>URL verification</span><code>/v1/url/verify</code></li>
+            <li><span>Webpage metadata</span><code>/v1/url/metadata</code></li>
+            <li><span>Batch URL checker</span><code>/v1/url/batch</code></li>
+            <li><span>Webpage to Markdown</span><code>/v1/web/extract</code></li>
+            <li><span>Structured web data</span><code>/v1/web/structured</code></li>
+            <li><span>Link extraction</span><code>/v1/web/links</code></li>
+            <li><span>Batch webpage extraction</span><code>/v1/web/batch</code></li>
+          </ul>
+        </article>
+        <article class="api-card">
+          <h3>Company &amp; domain intelligence</h3>
+          <p>Investigate public company websites, domain records and recent regulatory filings.</p>
+          <ul class="api-routes">
+            <li><span>DNS records</span><code>/v1/domain/dns</code></li>
+            <li><span>RDAP registration</span><code>/v1/domain/rdap</code></li>
+            <li><span>Website technology signals</span><code>/v1/domain/technology</code></li>
+            <li><span>Company website profile</span><code>/v1/domain/company-site</code></li>
+            <li><span>Company domain report</span><code>/v1/domain/report</code></li>
+            <li><span>Homepage change detection</span><code>/v1/domain/site-change</code></li>
+            <li><span>Recent SEC EDGAR filings</span><code>/v1/company/filings</code></li>
+          </ul>
+        </article>
+        <article class="api-card">
+          <h3>PDF &amp; document extraction</h3>
+          <p>Work with native PDF text and tables for research and financial document workflows.</p>
+          <ul class="api-routes">
+            <li><span>PDF text</span><code>/v1/document/text</code></li>
+            <li><span>PDF tables</span><code>/v1/document/tables</code></li>
+            <li><span>PDF to Markdown</span><code>/v1/document/markdown</code></li>
+          </ul>
+        </article>
+        <article class="api-card">
+          <h3>Base blockchain intelligence</h3>
+          <p>Research token prices, wallet holdings, contract signals and sampled liquidity on Base.</p>
+          <ul class="api-routes">
+            <li><span>Token spot price</span><code>/v1/crypto/price</code></li>
+            <li><span>Contract risk indicators</span><code>/v1/crypto/risk</code></li>
+            <li><span>Wallet portfolio</span><code>/v1/crypto/portfolio</code></li>
+            <li><span>Holder analysis</span><code>/v1/crypto/holders</code></li>
+            <li><span>DEX liquidity</span><code>/v1/crypto/liquidity</code></li>
+            <li><span>Token research report</span><code>/v1/crypto/report</code></li>
+          </ul>
+        </article>
+        </div>
+        <p class="api-note">Web extraction uses public static HTML, not browser rendering. PDF extraction uses native document content, not OCR. Company information is source-linked and may be incomplete; blockchain results have bounded coverage and are not investment advice or a security audit.</p>
+        <div class="api-links">
+          <a href="https://api.lrsinteractive.co/openapi.json">OpenAPI schema</a>
+          <a href="https://github.com/glars86/lrs-agent-toolkit/blob/main/skills/lrs-interactive/references/endpoints.md">Endpoint examples and published pricing</a>
+        </div>
+      </section>
+
+      <section class="home-section" id="install" aria-labelledby="install-heading">
+        <h2 id="install-heading">Start building with LRS</h2>
+        <p class="section-lead">Use your existing x402-compatible buyer or connect LRS to a local MCP client. No LRS subscription or API key is required for paid requests.</p>
+        <div class="api-install">
+          <h3>Install the MCP integration</h3>
+          <p>Node.js 22 or newer. Install the pinned release using the verified public npm archive:</p>
+          <pre><code>npx --yes --package https://registry.npmjs.org/@lrsinteractive/mcp/-/mcp-0.1.0.tgz -- lrs-mcp</code></pre>
+          <p>Configure this command as a local stdio MCP server in a compatible client. Append <code>--version</code> to check installation. Installation and discovery do not make payments. Paid calls require a compatible buyer, available USDC on Base and explicit spending authorization.</p>
+          <details>
+            <summary>Package-name installation (when registry lookup is available)</summary>
+            <pre><code>npx --yes --package @lrsinteractive/mcp@0.1.0 -- lrs-mcp</code></pre>
+          </details>
+          <div class="api-links">
+            <a href="https://www.npmjs.com/package/@lrsinteractive/mcp">npm package</a>
+            <a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.glars86%2Flrs-mcp/versions/0.1.0">MCP Registry record</a>
+            <a href="https://github.com/glars86/lrs-agent-toolkit">Agent toolkit and setup instructions</a>
+            <a href="https://clawhub.ai/glars86/lrs-interactive">ClawHub skill</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="home-section" aria-labelledby="workflow-heading">
+        <h2 id="workflow-heading">Practical workflows</h2>
+        <div class="api-grid">
+          <article class="api-card">
+            <h3>Financial document research</h3>
+            <p>Extract candidate table rows from public financial PDFs with source page references, or locate recent SEC filings by company CIK.</p>
+            <a href="https://github.com/glars86/lrs-agent-toolkit/blob/main/skills/lrs-interactive/references/PDF_TABLE_WORKFLOW.md">Financial PDF workflow</a>
+          </article>
+          <article class="api-card">
+            <h3>Supplier and company research</h3>
+            <p>Collect public domain records and website signals, or compare homepage fingerprints over time using customer-authorized checks.</p>
+            <div class="api-links">
+              <a href="https://github.com/glars86/lrs-agent-toolkit/blob/main/N8N_DOMAIN_RESEARCH.md">n8n workflow</a>
+              <a href="https://apify.com/lrsinteractive/lrs-domain-research">Apify Actor</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="home-section" aria-labelledby="payments-heading">
+        <h2 id="payments-heading">How payments work</h2>
+        <p class="section-lead">Your compatible client requests a quote, authorizes the USDC payment on Base and receives the API result. Wallet credentials stay with the buyer. The LRS MCP integration supports spending caps and retrieval of finalized results using existing recovery tickets.</p>
+        <a href="https://api.lrsinteractive.co/docs">Read the API reference</a>
+      </section>
+    </div>
+
+    <section class="container home-section home-apps" aria-labelledby="apps-heading">
+      <h2 id="apps-heading">Apps &amp; games</h2>
+      <div class="card-grid">
       <article class="card">
         <h2>Replay: Save & Watch Later</h2>
         <p>
@@ -43,12 +213,13 @@
           LRS Interactive is developing original mobile games under the Grimlar Studio brand.
         </p>
       </article>
+      </div>
     </section>
 
-    <section class="container contact">
+    <section class="container contact home-contact">
   <h2>Contact</h2>
   <p>
-    For app support, privacy questions, or business inquiries, please use the appropriate support page linked above.
+    For API integration questions or business inquiries, contact <a href="mailto:gary@lrsinteractive.co">gary@lrsinteractive.co</a>. For Replay support or privacy questions, please use the existing support and privacy pages linked above.
   </p>
 </section>
   </main>
