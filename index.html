@@ -3,207 +3,87 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>LRS Interactive | Intelligence infrastructure for AI agents</title>
-  <meta name="description" content="23 pay-per-request APIs for web research, PDF extraction, company intelligence and Base blockchain data. Pay with prepaid USD credits or x402 USDC. LRS Interactive also builds Replay for iOS.">
-  <link rel="stylesheet" href="styles.css">
+  <title>LRS Interactive LLC | Independent software studio</title>
+  <meta name="description" content="LRS Interactive builds tools for developers and AI agents, mobile apps for everyday life, and original games under Grimlar Studio.">
   <meta name="theme-color" content="#0b1218">
-  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/home.css">
+  <link rel="stylesheet" href="/company.css">
 </head>
-<body class="home-page">
+<body class="home-page company-page">
   <header class="site-header">
     <div class="container nav">
-      <a class="logo" href="/" aria-label="LRS Interactive home"><img src="assets/enso-white.svg" width="48" height="48" alt=""><span>LRS Interactive</span></a>
+      <a class="logo" href="/" aria-label="LRS Interactive home"><img src="/assets/enso-white.svg" width="48" height="48" alt=""><span>LRS Interactive</span></a>
       <nav aria-label="Main navigation">
-        <a href="#apis">API Catalog</a>
-        <a href="#install">Integrate</a>
-        <a href="#payments">Pricing</a>
-        <a href="#resources">Resources</a>
+        <a href="/apis/">Agent APIs</a>
         <a href="/replay/">Replay</a>
-        <a class="nav-account" href="https://direct.lrsinteractive.co/account">Account</a>
-        <a class="nav-cta" href="https://direct.lrsinteractive.co/">Get started</a>
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="https://direct.lrsinteractive.co/">Developer access</a>
       </nav>
     </div>
   </header>
-
   <main>
     <section class="home-hero" aria-labelledby="hero-heading">
       <div class="hero-orbit" aria-hidden="true"></div>
       <div class="container hero-content">
-        <p class="eyebrow">Research &amp; data APIs</p>
-        <h1 id="hero-heading">Intelligence<br>infrastructure<br>for AI agents.</h1>
-        <p class="lead">One integration. Transparent usage-based pricing. Multiple payment options.</p>
+        <p class="eyebrow">Independent software studio</p>
+        <h1 id="hero-heading">Technology for<br>people, agents<br>and ideas.</h1>
+        <p class="lead">We build research and data infrastructure for AI, thoughtful mobile apps for everyday life, and original games that invite you to explore.</p>
         <div class="api-actions">
-          <a class="button" href="https://direct.lrsinteractive.co/">Get started with email</a>
-          <a class="text-link" href="#apis">Browse all 23 APIs <span aria-hidden="true">→</span></a>
+          <a class="button" href="#products">Explore our products</a>
+          <a class="text-link" href="/apis/">Explore our APIs <span aria-hidden="true">→</span></a>
         </div>
-        <p class="hero-note">Built for developers and autonomous agents. No subscription required.</p>
       </div>
     </section>
-
-    <div class="container" id="apis">
-      <section class="home-section featured" aria-labelledby="featured-heading">
-        <h2 id="featured-heading">What you can build</h2>
+    <div class="container">
+      <section class="home-section company-products" id="products" aria-labelledby="products-heading">
+        <p class="eyebrow">What we build</p>
+        <h2 id="products-heading">Three directions. One creative studio.</h2>
+        <p class="section-lead">Practical software, useful intelligence and immersive experiences.</p>
         <div class="featured-grid">
-          <article class="feature-card"><h3>Web and citations</h3><p>Check reachability before citing a source or ingesting a page.</p><p class="request-price"><strong>$0.002</strong> per successful request</p><code>/v1/url/verify</code></article>
-          <article class="feature-card"><h3>Document and financial extraction</h3><p>Extract tables from native PDFs for spreadsheets and research pipelines.</p><p class="request-price"><strong>$0.008</strong> per successful request</p><code>/v1/document/tables</code></article>
-          <article class="feature-card"><h3>Company and domain research</h3><p>Review public registration, DNS and website evidence for a supplier.</p><p class="request-price"><strong>$0.009</strong> per successful request</p><code>/v1/domain/report</code></article>
-          <article class="feature-card"><h3>Blockchain intelligence</h3><p>Research public Base token signals, wallet holdings and liquidity.</p><code>/v1/crypto/risk</code></article>
-          <article class="feature-card"><h3>Website change detection</h3><p>Compare a homepage to a saved fingerprint on your own schedule.</p><code>/v1/domain/site-change</code></article>
-          <article class="feature-card feature-more"><h3>All 23 APIs</h3><p>Explore available endpoints, usage prices and integration options.</p><a class="text-link" href="https://direct.lrsinteractive.co/catalog">View live catalog <span aria-hidden="true">→</span></a></article>
-        </div>
-        <p class="api-note">Illustrative Direct prices for the listed endpoints; the live catalog provides current pricing.</p>
-      </section>
-
-      <section class="home-section" id="payments" aria-labelledby="payments-heading">
-        <p class="eyebrow">Two ways to pay</p>
-        <h2 id="payments-heading">Choose the integration that works for you.</h2>
-        <p class="section-lead">Access the same 23 APIs with either prepaid USD credits or wallet-based micropayments.</p>
-        <div class="api-grid payment-grid">
-          <article class="api-card payment-card"><p class="eyebrow">USD prepaid credits</p><h3>LRS Direct</h3><p>Sign in with email, add credits starting at $10, generate an API key and set spending limits. No cryptocurrency required.</p><a class="button" href="https://direct.lrsinteractive.co/">Get started with Direct</a><div class="api-links"><a href="https://direct.lrsinteractive.co/catalog">Live catalog &amp; prices</a><a href="https://direct.lrsinteractive.co/billing">Billing &amp; refunds</a></div></article>
-          <article class="api-card payment-card"><p class="eyebrow">USDC on Base</p><h3>LRS x402</h3><p>Use a compatible wallet-enabled agent to pay per request. Discover tools and obtain unsigned quotes before authorizing a payment.</p><a class="button button-secondary" href="https://api.lrsinteractive.co/docs">Explore x402 documentation</a><div class="api-links"><a href="#install">Install agent tools</a><a href="https://api.lrsinteractive.co/openapi.json">OpenAPI schema</a></div></article>
-        </div>
-      </section>
-
-      <section class="home-section" aria-labelledby="catalog-heading">
-        <h2 id="catalog-heading">API catalog</h2>
-        <p class="section-lead">All 23 routes accept POST requests. View current USD prices in the Direct catalog, or obtain an unsigned x402 quote before authorizing a USDC purchase.</p>
-        <div class="api-grid">
-        <article class="api-card">
-          <h3>Web research</h3>
-          <p>Check citations, extract public web content and turn static webpages into structured data.</p>
-          <ul class="api-routes">
-            <li><span>URL verification</span><code>/v1/url/verify</code></li>
-            <li><span>Webpage metadata</span><code>/v1/url/metadata</code></li>
-            <li><span>Batch URL checker</span><code>/v1/url/batch</code></li>
-            <li><span>Webpage to Markdown</span><code>/v1/web/extract</code></li>
-            <li><span>Structured web data</span><code>/v1/web/structured</code></li>
-            <li><span>Link extraction</span><code>/v1/web/links</code></li>
-            <li><span>Batch webpage extraction</span><code>/v1/web/batch</code></li>
-          </ul>
-        </article>
-        <article class="api-card">
-          <h3>Company &amp; domain intelligence</h3>
-          <p>Investigate public company websites, domain records and recent regulatory filings.</p>
-          <ul class="api-routes">
-            <li><span>DNS records</span><code>/v1/domain/dns</code></li>
-            <li><span>RDAP registration</span><code>/v1/domain/rdap</code></li>
-            <li><span>Website technology signals</span><code>/v1/domain/technology</code></li>
-            <li><span>Company website profile</span><code>/v1/domain/company-site</code></li>
-            <li><span>Company domain report</span><code>/v1/domain/report</code></li>
-            <li><span>Homepage change detection</span><code>/v1/domain/site-change</code></li>
-            <li><span>Recent SEC EDGAR filings</span><code>/v1/company/filings</code></li>
-          </ul>
-        </article>
-        <article class="api-card">
-          <h3>PDF &amp; document extraction</h3>
-          <p>Work with native PDF text and tables for research and financial document workflows.</p>
-          <ul class="api-routes">
-            <li><span>PDF text</span><code>/v1/document/text</code></li>
-            <li><span>PDF tables</span><code>/v1/document/tables</code></li>
-            <li><span>PDF to Markdown</span><code>/v1/document/markdown</code></li>
-          </ul>
-        </article>
-        <article class="api-card">
-          <h3>Base blockchain intelligence</h3>
-          <p>Research token prices, wallet holdings, contract signals and sampled liquidity on Base.</p>
-          <ul class="api-routes">
-            <li><span>Token spot price</span><code>/v1/crypto/price</code></li>
-            <li><span>Contract risk indicators</span><code>/v1/crypto/risk</code></li>
-            <li><span>Wallet portfolio</span><code>/v1/crypto/portfolio</code></li>
-            <li><span>Holder analysis</span><code>/v1/crypto/holders</code></li>
-            <li><span>DEX liquidity</span><code>/v1/crypto/liquidity</code></li>
-            <li><span>Token research report</span><code>/v1/crypto/report</code></li>
-          </ul>
-        </article>
-        </div>
-        <p class="api-note">Web extraction uses public static HTML, not browser rendering. PDF extraction uses native document content, not OCR. Company information is source-linked and may be incomplete; blockchain results have bounded coverage and are not investment advice or a security audit.</p>
-        <div class="api-links">
-          <a href="https://api.lrsinteractive.co/openapi.json">OpenAPI schema</a>
-          <a href="https://github.com/glars86/lrs-agent-toolkit/blob/main/skills/lrs-interactive/references/endpoints.md">Endpoint examples and published pricing</a>
-        </div>
-      </section>
-
-      <section class="home-section" id="install" aria-labelledby="install-heading">
-        <h2 id="install-heading">Start building with LRS</h2>
-        <p class="section-lead">Use a Direct API key for prepaid USD access, or connect a compatible x402 buyer or local MCP client for wallet payments. No subscription is required.</p>
-        <div class="api-install direct-install"><h3>Use LRS Direct</h3><p>Create your account, purchase credits and generate an API key in the dashboard. Follow the integration guide for request headers, limits and examples.</p><div class="api-links"><a href="https://direct.lrsinteractive.co/">Open LRS Direct</a><a href="https://direct.lrsinteractive.co/catalog">Direct API catalog</a></div></div>
-        <div class="api-install">
-          <h3>Install the x402 MCP integration</h3>
-          <p>Node.js 22 or newer. Install the pinned release using the verified public npm archive:</p>
-          <pre><code>npx --yes --package https://registry.npmjs.org/@lrsinteractive/mcp/-/mcp-0.1.0.tgz -- lrs-mcp</code></pre>
-          <p>Configure this command as a local stdio MCP server in a compatible client. Append <code>--version</code> to check installation. Installation and discovery do not make payments. Paid calls require a compatible buyer, available USDC on Base and explicit spending authorization.</p>
-          <details>
-            <summary>Package-name installation (when registry lookup is available)</summary>
-            <pre><code>npx --yes --package @lrsinteractive/mcp@0.1.0 -- lrs-mcp</code></pre>
-          </details>
-          <div class="api-links">
-            <a href="https://www.npmjs.com/package/@lrsinteractive/mcp">npm package</a>
-            <a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.glars86%2Flrs-mcp/versions/0.1.0">MCP Registry record</a>
-            <a href="https://github.com/glars86/lrs-agent-toolkit">Agent toolkit and setup instructions</a>
-            <a href="https://clawhub.ai/glars86/lrs-interactive">ClawHub skill</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="home-section" id="resources" aria-labelledby="workflow-heading">
-        <h2 id="workflow-heading">Practical workflows</h2>
-        <div class="api-grid">
-          <article class="api-card">
-            <h3>Financial document research</h3>
-            <p>Extract candidate table rows from public financial PDFs with source page references, or locate recent SEC filings by company CIK.</p>
-            <a href="https://github.com/glars86/lrs-agent-toolkit/blob/main/skills/lrs-interactive/references/PDF_TABLE_WORKFLOW.md">Financial PDF workflow</a>
+          <article class="feature-card company-product" id="apis">
+            <div class="product-symbol" aria-hidden="true"><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m10 8-7 8 7 8m12-16 7 8-7 8m-3-20-6 24"/></svg></div>
+            <p class="eyebrow">Developer &amp; agent infrastructure</p>
+            <h3>LRS Agent APIs</h3>
+            <p>23 pay-per-request APIs for web research, document extraction, company intelligence and blockchain data. Choose USD credits or x402 wallet payments.</p>
+            <a class="text-link product-link" href="/apis/">Explore APIs &amp; integrations <span aria-hidden="true">→</span></a>
+            <div class="product-details"><a id="install" href="/apis/#install">Integration guide</a><a id="payments" href="/apis/#payments">Pricing</a><a id="resources" href="/apis/#resources">Resources</a></div>
           </article>
-          <article class="api-card">
-            <h3>Supplier and company research</h3>
-            <p>Collect public domain records and website signals, or compare homepage fingerprints over time using customer-authorized checks.</p>
-            <div class="api-links">
-              <a href="https://github.com/glars86/lrs-agent-toolkit/blob/main/N8N_DOMAIN_RESEARCH.md">n8n workflow</a>
-              <a href="https://apify.com/lrsinteractive/lrs-domain-research">Apify Actor</a>
-            </div>
+          <article class="feature-card company-product" id="apps">
+            <div class="product-symbol" aria-hidden="true"><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="18" height="26" rx="4"/><path d="m13 11 8 5-8 5zM14 25h4"/></svg></div>
+            <p class="eyebrow">Mobile applications</p>
+            <h3>Replay</h3>
+            <p>Save the videos, links and posts you love across your favorite platforms, then organize them into collections to revisit whenever you want.</p>
+            <a class="text-link product-link" href="/replay/">Discover Replay <span aria-hidden="true">→</span></a>
+            <div class="product-details"><a href="/replay/support/">Support</a><a href="/replay/privacy/">Privacy</a></div>
+          </article>
+          <article class="feature-card company-product" id="games">
+            <div class="product-symbol" aria-hidden="true"><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 9h12c4 0 6 4 7 10 1 5-2 7-5 4l-4-4h-8l-4 4c-3 3-6 1-5-4 1-6 3-10 7-10Z"/><path d="M9 12v7m-3.5-3.5h7m9 0h.1m4-3h.1"/></svg></div>
+            <p class="eyebrow">Original games</p>
+            <h3>Grimlar Studio</h3>
+            <p>Our creative games division, developing original mobile games and exploring new interactive experiences.</p>
+            <p class="development-status">In development</p>
           </article>
         </div>
       </section>
-
-      
+      <section class="home-section company-about" id="about" aria-labelledby="about-heading">
+        <div><p class="eyebrow">About LRS Interactive</p><h2 id="about-heading">Built with curiosity.<br>Designed to be useful.</h2></div>
+        <div><p>LRS Interactive LLC is an independent software studio bringing together practical developer tools, consumer applications and creative interactive projects.</p><p>Our goal is to make technology easier to use, whether you are building an autonomous agent, organizing your digital life or discovering a new game.</p></div>
+      </section>
+      <section class="home-section home-contact" id="contact" aria-labelledby="contact-heading">
+        <p class="eyebrow">Get in touch</p><h2 id="contact-heading">Let's connect.</h2>
+        <p class="section-lead">For business inquiries, contact <a href="mailto:gary@lrsinteractive.co">gary@lrsinteractive.co</a>. For API and billing questions, email <a href="mailto:support@lrsinteractive.co">support@lrsinteractive.co</a>. Replay users can visit our <a href="/replay/support/">Replay support page</a>.</p>
+      </section>
     </div>
-
-    <section class="container home-section home-apps" aria-labelledby="apps-heading">
-      <h2 id="apps-heading">Apps &amp; games</h2>
-      <div class="card-grid">
-      <article class="card">
-        <h2>Replay: Save & Watch Later</h2>
-        <p>
-          Save videos, links, and posts from the apps you already use, then organize them into collections for later.
-        </p>
-        <a class="button" href="/replay/">Learn about Replay</a>
-      </article>
-
-      <article class="card">
-        <h2>Games</h2>
-        <p>
-          LRS Interactive is developing original mobile games under the Grimlar Studio brand.
-        </p>
-      </article>
-      </div>
-    </section>
-
-    <section class="container contact home-contact">
-  <h2>Contact</h2>
-  <p>
-    For API or billing support, contact <a href="mailto:support@lrsinteractive.co">support@lrsinteractive.co</a>. For business inquiries, email <a href="mailto:gary@lrsinteractive.co">gary@lrsinteractive.co</a>. For Replay, visit <a href="/replay/support/">support</a> or <a href="/replay/privacy/">privacy</a>.
-  </p>
-</section>
   </main>
-
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-links"><a href="https://direct.lrsinteractive.co/billing">Direct billing</a><a href="https://direct.lrsinteractive.co/terms">Direct terms</a><a href="https://direct.lrsinteractive.co/privacy">Direct privacy</a><a href="/replay/">Replay</a></div>
+      <div class="footer-links"><a href="/apis/">Agent APIs</a><a href="/replay/">Replay</a><a href="#games">Grimlar Studio</a><a href="/replay/privacy/">Replay privacy</a><a href="https://direct.lrsinteractive.co/privacy">Direct privacy</a><a href="https://direct.lrsinteractive.co/terms">Direct terms</a></div>
       <p>© <span id="year"></span> LRS Interactive LLC. All rights reserved.</p>
     </div>
   </footer>
-
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
