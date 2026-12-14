@@ -1,47 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 600" width="1100" height="600">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 600" width="2200" height="1200">
   <defs>
-    <linearGradient id="rim" x1="120" y1="560" x2="1080" y2="100" gradientUnits="userSpaceOnUse">
+    <linearGradient id="rim" x1="110" y1="560" x2="1080" y2="100" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#36a88e" stop-opacity="0"/>
-      <stop offset=".26" stop-color="#43bba1" stop-opacity=".10"/>
-      <stop offset=".56" stop-color="#8fe8d3" stop-opacity=".42"/>
-      <stop offset=".68" stop-color="#b5f2e3" stop-opacity=".38"/>
-      <stop offset=".86" stop-color="#58c7b2" stop-opacity=".16"/>
-      <stop offset="1" stop-color="#226b68" stop-opacity=".03"/>
+      <stop offset=".23" stop-color="#43bba1" stop-opacity=".20"/>
+      <stop offset=".50" stop-color="#86e4ce" stop-opacity=".66"/>
+      <stop offset=".64" stop-color="#99ead7" stop-opacity=".62"/>
+      <stop offset=".84" stop-color="#53c6b1" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#226b68" stop-opacity=".06"/>
     </linearGradient>
-    <linearGradient id="glow" x1="120" y1="560" x2="1080" y2="100" gradientUnits="userSpaceOnUse">
+    <linearGradient id="atmosphere" x1="110" y1="560" x2="1080" y2="100" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#1f8b77" stop-opacity="0"/>
-      <stop offset=".38" stop-color="#2cc5a6" stop-opacity=".16"/>
-      <stop offset=".64" stop-color="#56e5c4" stop-opacity=".34"/>
-      <stop offset="1" stop-color="#1f8b77" stop-opacity=".02"/>
+      <stop offset=".28" stop-color="#2dc4a5" stop-opacity=".29"/>
+      <stop offset=".62" stop-color="#50e6c4" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#1f8b77" stop-opacity=".05"/>
     </linearGradient>
-    <radialGradient id="surface" cx=".60" cy=".06" r=".92">
-      <stop offset="0" stop-color="#173f3d" stop-opacity=".62"/>
-      <stop offset=".45" stop-color="#10262b" stop-opacity=".48"/>
+    <radialGradient id="surface" cx=".55" cy="0" r=".89" gradientTransform="scale(1 1.12)">
+      <stop stop-color="#17413e" stop-opacity=".78"/>
+      <stop offset=".43" stop-color="#10262b" stop-opacity=".76"/>
       <stop offset="1" stop-color="#0b1218" stop-opacity="0"/>
     </radialGradient>
-    <filter id="glowWide" x="-30%" y="-50%" width="160%" height="200%" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    <filter id="glowMid" x="-20%" y="-35%" width="140%" height="170%" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="10"/>
-    </filter>
-    <path id="curve" d="M 65 620 C 315 270 645 82 1140 84"/>
-    <linearGradient id="fade" x2="0" y2="1">
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="600" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="white"/>
-      <stop offset=".72" stop-color="white"/>
+      <stop offset=".57" stop-color="white"/>
       <stop offset="1" stop-color="black"/>
     </linearGradient>
-    <mask id="bottomFade">
-      <rect width="1100" height="600" fill="url(#fade)"/>
-    </mask>
+    <mask id="surface-fade" maskUnits="userSpaceOnUse" x="0" y="0" width="1100" height="600"><rect width="1100" height="600" fill="url(#fade)"/></mask>
+    <filter id="wide" x="-30%" y="-55%" width="160%" height="210%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="30"/></filter>
+    <filter id="medium" x="-20%" y="-35%" width="140%" height="170%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="12"/></filter>
+    <path id="curve" d="M 65 620 C 315 270 640 77 1140 84"/>
   </defs>
-  <g mask="url(#bottomFade)">
-    <path d="M65 620 C315 270 645 82 1140 84 L1140 650 Z" fill="url(#surface)"/>
-    <g fill="none" stroke-linecap="round" stroke-linejoin="round" shape-rendering="geometricPrecision">
-      <use href="#curve" stroke="url(#glow)" stroke-width="52" filter="url(#glowWide)" opacity=".35"/>
-      <use href="#curve" stroke="url(#glow)" stroke-width="18" filter="url(#glowMid)" opacity=".28"/>
-      <use href="#curve" stroke="url(#rim)" stroke-width="4.2" opacity=".34"/>
-      <use href="#curve" stroke="url(#rim)" stroke-width="2.2" opacity=".92"/>
+  <path d="M65 620 C315 270 640 77 1140 84 L1140 650 Z" fill="url(#surface)" mask="url(#surface-fade)"/>
+  <g fill="none" stroke-linecap="round">
+    <g mask="url(#surface-fade)">
+      <use href="#curve" stroke="url(#atmosphere)" stroke-width="62" filter="url(#wide)" opacity=".82"/>
+      <use href="#curve" stroke="url(#atmosphere)" stroke-width="20" filter="url(#medium)" opacity=".76"/>
     </g>
+    <!-- The visible rim is a single native vector stroke, outside all masks and filters. -->
+    <path d="M 65 620 C 315 270 640 77 1140 84" stroke="url(#rim)" stroke-width="3.4" shape-rendering="geometricPrecision"/>
   </g>
 </svg>
