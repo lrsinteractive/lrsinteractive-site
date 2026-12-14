@@ -1,0 +1,21 @@
+/* Company homepage only. The dedicated API page uses home.css unchanged. */
+.company-page .hero-content { padding-bottom: 72px; }
+.company-page .company-products { padding-top: 26px; }
+.company-page .company-product { padding: clamp(20px, 2.5vw, 30px); gap: 12px; min-height: 300px; }
+.company-page .company-product .eyebrow { color: var(--accent); font-size: .72rem; letter-spacing: .08em; margin: 0; }
+.company-page .company-product h3 { font-size: 1.7rem; letter-spacing: -.04em; }
+.company-page .product-symbol { display: grid; place-items: center; width: 55px; height: 55px; border-radius: 12px; border: 1px solid #41635f; background: #203b3c; color: var(--accent); margin-bottom: 5px; }
+.company-page .product-link { margin-top: auto; padding-top: 12px; }
+.company-page .product-details { display: flex; flex-wrap: wrap; gap: 5px 15px; font-size: .82rem; }
+.company-page .product-details a { color: var(--muted); }
+.company-page .development-status { margin-top: auto; color: var(--accent); font-size: .88rem; padding-top: 12px; }
+.company-page .company-about { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 45px 0; }
+.company-page .company-about h2 { margin-bottom: 0; }
+.company-page .company-about p:not(.eyebrow) { color: var(--muted); margin: 0 0 14px; }
+.company-page .company-about p:last-child { margin-bottom: 0; }
+@media (max-width: 820px) {
+  .company-page .company-products .featured-grid { grid-template-columns: 1fr; }
+  .company-page .company-product { min-height: 0; }
+  .company-page .company-about { grid-template-columns: 1fr; gap: 20px; padding: 32px 0; }
+  .company-page .hero-content { padding-bottom: 38px; }
+}
