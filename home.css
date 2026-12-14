@@ -41,7 +41,8 @@
   top: calc(clamp(205px, 18.75vw, 270px) - min(20.7273vw, 392.7273px));
   width: min(76%, 1440px);
   aspect-ratio: 11 / 6;
-  background: url("/assets/hero-arc.svg?v=arc-20261214-7") right top / 100% 100% no-repeat;
+  display: block;
+  height: auto;
   opacity: 1;
 }
 .home-page .hero-content { position: relative; padding: 82px 0 54px; }

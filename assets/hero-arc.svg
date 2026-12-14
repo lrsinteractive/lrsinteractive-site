@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 600" width="2200" height="1200">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 600" width="1100" height="600">
   <defs>
     <linearGradient id="rim" x1="110" y1="560" x2="1080" y2="100" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#36a88e" stop-opacity="0"/>
@@ -6,19 +6,14 @@
       <stop offset=".50" stop-color="#86e4ce" stop-opacity=".66"/>
       <stop offset=".64" stop-color="#99ead7" stop-opacity=".62"/>
       <stop offset=".84" stop-color="#53c6b1" stop-opacity=".28"/>
-      <stop offset="1" stop-color="#226b68" stop-opacity=".06"/>
+      <stop offset=".97" stop-color="#226b68" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="atmosphere" x1="110" y1="560" x2="1080" y2="100" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#1f8b77" stop-opacity="0"/>
       <stop offset=".28" stop-color="#2dc4a5" stop-opacity=".29"/>
       <stop offset=".62" stop-color="#50e6c4" stop-opacity=".72"/>
-      <stop offset="1" stop-color="#1f8b77" stop-opacity=".05"/>
+      <stop offset=".94" stop-color="#1f8b77" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="surface" cx=".55" cy="0" r=".89" gradientTransform="scale(1 1.12)">
-      <stop stop-color="#17413e" stop-opacity=".78"/>
-      <stop offset=".43" stop-color="#10262b" stop-opacity=".76"/>
-      <stop offset="1" stop-color="#0b1218" stop-opacity="0"/>
-    </radialGradient>
     <linearGradient id="fade" x1="0" y1="0" x2="0" y2="600" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="white"/>
       <stop offset=".57" stop-color="white"/>
@@ -29,7 +24,6 @@
     <filter id="medium" x="-20%" y="-35%" width="140%" height="170%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="12"/></filter>
     <path id="curve" d="M 65 620 C 315 270 640 77 1140 84"/>
   </defs>
-  <path d="M65 620 C315 270 640 77 1140 84 L1140 650 Z" fill="url(#surface)" mask="url(#surface-fade)"/>
   <g fill="none" stroke-linecap="round">
     <g mask="url(#surface-fade)">
       <use href="#curve" stroke="url(#atmosphere)" stroke-width="62" filter="url(#wide)" opacity=".82"/>
