@@ -37,10 +37,11 @@
 }
 .home-page .hero-orbit {
   position: absolute; pointer-events: none; z-index: -1;
-  inset: 0 0 auto auto;
+  right: 0;
+  top: calc(clamp(205px, 18.75vw, 270px) - min(20.7273vw, 392.7273px));
   width: min(76%, 1440px);
-  height: clamp(410px, 37.5vw, 540px);
-  background: url("/assets/hero-arc.svg?v=arc-20261214-6") right top / 100% auto no-repeat;
+  aspect-ratio: 11 / 6;
+  background: url("/assets/hero-arc.svg?v=arc-20261214-7") right top / 100% 100% no-repeat;
   opacity: 1;
 }
 .home-page .hero-content { position: relative; padding: 82px 0 54px; }
@@ -116,7 +117,7 @@
   .home-page .container { width: calc(100% - 40px); }
   .home-page .featured-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .home-page .hero-content { padding-top: 54px; }
-  .home-page .hero-orbit { width: 105%; right: -35%; height: 420px; opacity: .38; }
+  .home-page .hero-orbit { width: 105%; right: -35%; top: calc(210px - 28.6364vw); opacity: .38; }
 }
 @media (max-width: 560px) {
   .home-page .container { width: calc(100% - 32px); }
