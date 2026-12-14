@@ -40,7 +40,7 @@
   inset: 0 0 auto auto;
   width: min(76%, 1440px);
   height: clamp(410px, 37.5vw, 540px);
-  background: url("/assets/hero-arc.svg?v=arc-20261214-4") right center / 100% auto no-repeat;
+  background: url("/assets/hero-arc.svg?v=arc-20261214-5") right center / 100% auto no-repeat;
   opacity: 1;
 }
 .home-page .hero-content { position: relative; padding: 82px 0 54px; }
