@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lrsinteractive.co/businessintel/sitemap.xml
