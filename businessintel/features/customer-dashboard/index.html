@@ -3,18 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Small Business Intelligence Dashboard | BusinessIntel</title>
-<meta name="description" content="Review customer leads, search rankings and competitor developments in one dashboard. Track opportunities and manage your research preferences.">
-<meta property="og:title" content="Small Business Intelligence Dashboard | BusinessIntel">
+<title>Small Business Growth Dashboard | BusinessIntel</title>
+<meta name="description" content="Track business growth opportunities, customer leads, Google rankings and competitor developments in one personalized dashboard.">
+<meta property="og:title" content="Small Business Growth Dashboard | BusinessIntel">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BusinessIntel">
-<meta property="og:description" content="Review customer leads, search rankings and competitor developments in one dashboard. Track opportunities and manage your research preferences.">
+<meta property="og:description" content="Track business growth opportunities, customer leads, Google rankings and competitor developments in one personalized dashboard.">
 <link rel="canonical" href="https://lrsinteractive.co/businessintel/features/customer-dashboard/">
 <meta property="og:url" content="https://lrsinteractive.co/businessintel/features/customer-dashboard/">
 <meta property="og:image" content="https://lrsinteractive.co/businessintel/social.png">
 <meta property="og:image:alt" content="BusinessIntel · Intelligence that means business.">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Small Business Intelligence Dashboard", "description": "Review customer leads, search rankings and competitor developments in one dashboard. Track opportunities and manage your research preferences.", "url": "https://lrsinteractive.co/businessintel/features/customer-dashboard/", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "BusinessIntel", "url": "https://lrsinteractive.co/businessintel/", "publisher": {"@type": "Organization", "name": "LRS Interactive LLC", "url": "https://lrsinteractive.co/"}}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "BusinessIntel", "item": "https://lrsinteractive.co/businessintel/"}, {"@type": "ListItem", "position": 2, "name": "Small Business Intelligence Dashboard", "item": "https://lrsinteractive.co/businessintel/features/customer-dashboard/"}]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Small Business Growth Dashboard", "description": "Track business growth opportunities, customer leads, Google rankings and competitor developments in one personalized dashboard.", "url": "https://lrsinteractive.co/businessintel/features/customer-dashboard/", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "BusinessIntel", "url": "https://lrsinteractive.co/businessintel/", "publisher": {"@type": "Organization", "name": "LRS Interactive LLC", "url": "https://lrsinteractive.co/"}}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "BusinessIntel", "item": "https://lrsinteractive.co/businessintel/"}, {"@type": "ListItem", "position": 2, "name": "Small Business Growth Dashboard", "item": "https://lrsinteractive.co/businessintel/features/customer-dashboard/"}]}}</script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const key = 'businessintel-analytics-choice';
+  const id = 'G-61JJ72SZKQ';
+  const status = document.getElementById('analytics-status');
+  let choice = '';
+  try { choice = localStorage.getItem(key) || ''; } catch (_) {}
+  function start() {
+    if (location.origin !== 'https://lrsinteractive.co' || !location.pathname.startsWith('/businessintel/') || location.search || location.hash) return;
+    window['ga-disable-' + id] = false;
+    if (window.businessintelAnalyticsLoaded) return;
+    window.businessintelAnalyticsLoaded = true;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){window.dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', id, {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+      page_referrer: document.referrer ? new URL(document.referrer).origin : ''
+    });
+    const tag = document.createElement('script');
+    tag.async = true;
+    tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+    document.head.appendChild(tag);
+  }
+  function update(value) {
+    choice = value;
+    try { localStorage.setItem(key, value); } catch (_) {}
+    window['ga-disable-' + id] = value !== 'allow';
+    status.textContent = value === 'allow' ? 'Analytics allowed.' : 'Analytics declined.';
+    if (value === 'allow') start();
+    else {
+      for (const cookie of document.cookie.split(';')) {
+        const name = cookie.split('=')[0].trim();
+        if (name === '_ga' || name.startsWith('_ga_')) {
+          for (const domain of ['', ';domain=lrsinteractive.co', ';domain=.lrsinteractive.co']) {
+            document.cookie = name + '=;Max-Age=0;path=/' + domain;
+          }
+        }
+      }
+    }
+  }
+  document.getElementById('analytics-accept').addEventListener('click', () => update('allow'));
+  document.getElementById('analytics-decline').addEventListener('click', () => update('decline'));
+  if (choice === 'allow') start();
+  status.textContent = choice === 'allow' ? 'Analytics allowed.' : choice === 'decline' ? 'Analytics declined.' : 'Analytics off until you allow it.';
+});
+</script>
 <link rel="stylesheet" href="../../signal.css">
 <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
 </head>
@@ -27,6 +75,7 @@
     <a href="../../#industries">Industries</a>
     <a href="../../sample-report/">Sample briefing</a>
     <a href="../../methodology/">How It Works</a>
+    <a href="../../resources/">Resources</a>
   </nav>
   <a class="cta" href="../../beta/">Join the waitlist</a>
   <details class="mobile-menu"><summary aria-label="Navigation menu"><span aria-hidden="true"></span></summary>
@@ -35,6 +84,7 @@
     <a href="../../#industries">Industries</a>
     <a href="../../sample-report/">Sample briefing</a>
     <a href="../../methodology/">How It Works</a>
+    <a href="../../resources/">Resources</a>
   </nav>
   </details>
 </div></header>
@@ -69,6 +119,12 @@
   <a class="button" href="../../beta/">Join the waitlist</a>
 </aside>
 </main>
+<section aria-label="Analytics privacy preferences" style="padding:1rem;max-width:70rem;margin:auto;font-size:.875rem">
+<p>Optional website analytics: with your permission, Google Analytics uses cookies and collects device, traffic and page interaction information to help LRS Interactive understand website usage. We do not use this tracking for personalized advertising or on waitlist forms. Google processes this information as described in its <a href="https://policies.google.com/privacy">privacy policy</a>. You can change your choice here at any time. Questions: <a href="mailto:support@lrsinteractive.co">support@lrsinteractive.co</a>.</p>
+<button type="button" id="analytics-accept">Allow analytics</button>
+<button type="button" id="analytics-decline">Decline analytics</button>
+<span id="analytics-status" role="status"></span>
+</section>
 <footer><div class="wrap bar">
   <a href="https://lrsinteractive.co/"><b>LRS Interactive LLC</b></a>
   <span>Better intelligence. Better business decisions.</span>

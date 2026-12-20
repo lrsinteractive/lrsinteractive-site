@@ -217,3 +217,10 @@ header .mobile-menu { display: none; }
 }
 
 .result a .product-accent { color: var(--brand-blue); }
+
+/* Inclusive industry examples and expanded navigation. */
+.industry-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; padding: 0; list-style: none; }
+.industry-grid li { border: 1px solid var(--line); border-radius: .75rem; padding: 1rem; text-align: center; color: var(--blue); font-weight: 650; }
+header .bar > nav { gap: clamp(.75rem, 1.5vw, 1.5rem); }
+@media (max-width: 51rem) { .industry-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 23rem) { .industry-grid { grid-template-columns: 1fr; } }
