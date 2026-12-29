@@ -16,20 +16,32 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "How AI Business Intelligence Helps Your Business Grow", "description": "Learn how BusinessIntel combines personalized research, source-backed findings and practical recommendations to help small businesses grow.", "url": "https://lrsinteractive.co/businessintel/methodology/", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "BusinessIntel", "url": "https://lrsinteractive.co/businessintel/", "publisher": {"@type": "Organization", "name": "LRS Interactive LLC", "url": "https://lrsinteractive.co/"}}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "BusinessIntel", "item": "https://lrsinteractive.co/businessintel/"}, {"@type": "ListItem", "position": 2, "name": "How AI Business Intelligence Helps Your Business Grow", "item": "https://lrsinteractive.co/businessintel/methodology/"}]}}</script>
 <script>
-if (location.origin === 'https://lrsinteractive.co' && location.pathname.startsWith('/businessintel/') && !location.search && !location.hash) {
+// Record ordinary campaign visits without forwarding arbitrary URL parameters.
+(() => {
+  if (location.origin !== 'https://lrsinteractive.co' || !location.pathname.startsWith('/businessintel/') || location.hash) return;
+  const allowed = new Set(['ref', 'utm_source', 'utm_medium', 'utm_campaign']);
+  const campaign = new URLSearchParams();
+  const seen = new Set();
+  for (const [key, value] of new URLSearchParams(location.search)) {
+    if (!allowed.has(key) || seen.has(key) || !/^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$/.test(value)) return;
+    seen.add(key);
+    if (key !== 'ref') campaign.set(key, value);
+  }
+  const query = campaign.toString();
   window.dataLayer = window.dataLayer || [];
   function gtag(){window.dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-61JJ72SZKQ', {
     allow_google_signals: false,
     allow_ad_personalization_signals: false,
+    page_location: location.origin + location.pathname + (query ? '?' + query : ''),
     page_referrer: document.referrer ? new URL(document.referrer).origin : ''
   });
   const tag = document.createElement('script');
   tag.async = true;
   tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-61JJ72SZKQ';
   document.head.appendChild(tag);
-}
+})();
 </script>
 <link rel="stylesheet" href="../signal.css">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
